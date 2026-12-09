@@ -1,6 +1,6 @@
-# Harm Reduction (with a Sense of Humour) | V0.3.2
+# Harm Reduction (with a Sense of Humour) | V0.3.3
 
-Upload all six HTML pages, the downloads folder and the assets folder to the root of your GitHub Pages repository. Preserve the folder structure.
+Upload all seven HTML pages, the downloads folder and the assets folder to the root of your GitHub Pages repository. Preserve the folder structure.
 
 ## Changing images
 Replace the file at the same path and filename, then commit the change. No HTML edits needed. The homepage header is assets/photography/home-header.jpg (landscape JPEG). The shared logo is assets/branding/logo.png. Zoo graphics are assets/thinking-zoo/01-mind-reading-monkey.png through 09-rulebook-grey.png. Use PNG for animal graphics, including future transparent art. Keep the proportions similar for consistent layout.
@@ -43,3 +43,6 @@ Six music banners have optional play/pause controls. The actual recordings are n
 | 06 | Ain’t It Great to Be Crazy? | `06-aint-it-great-to-be-crazy.mp3` |
 | 12 | We’re Here (incorporating Auld Lang Syne) | `12-were-here.mp3` |
 | 13 | Sniff, Swig, Puff | `13-sniff-swig-puff.mp3` |
+
+## V0.3.3 – About the Fool
+The shared About navigation links to `about.html`. The homepage keeps its original introduction and adds a Meet the Fool link. The first-person About copy is a proposed public-facing draft: creator review and consent to disclose recovery and career aspirations are required before publishing. It does not claim current professional credentials or completed academic research. All existing materials and audio placeholders are unchanged.
