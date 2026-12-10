@@ -45,20 +45,68 @@
 .steps-feature .steps-copy{min-width:0;display:grid;gap:5px}.steps-feature strong{font-size:clamp(25px,6.6vw,36px);margin:0}.steps-feature small{font-size:12px;line-height:1.3;margin:0}.steps-feature .steps-arrow{font-size:22px;color:var(--yellow);font-weight:900}.steps-feature:focus-visible{outline-offset:4px}.steps-feature .eyebrow{margin:0;color:var(--yellow);font-size:9px;letter-spacing:.12em}
 @media(min-width:650px){.steps-feature{padding:18px 25px;gap:20px;min-height:132px}.steps-feature .steps-number{padding-right:22px}.steps-feature small{font-size:14px}}
 .reminder-feature{margin:0 0 20px}.reminder-feature h3{font:900 clamp(21px,5vw,29px)/1.15 Georgia,serif;margin:0 0 12px}.reminder-feature figure{margin:0}.reminder-feature img{display:block;width:100%;height:auto;border-radius:7px}.reminder-feature .card-image-link{display:block}.reminder-feature figcaption{font-size:12px;margin:8px 0 0}.reminder-feature .card-image-link:focus-visible{outline-offset:4px}.reminder-feature .eyebrow{margin-bottom:6px}.reminder-feature details{margin-top:12px;border-top:1px solid #d6d2c8;padding-top:10px}.reminder-feature summary{cursor:pointer;font-size:13px;font-weight:800}.reminder-feature details p{font-size:14px;margin:10px 0 0}
-</style></head><body><a class="skip" href="#main">Skip to content</a><div class="stripe"></div><header><div class="masthead"><img alt="Harm Reduction with a Sense of Humour" class="logo" src="assets/branding/logo.png"/></div><nav aria-label="Main navigation" class="nav" id="site-navigation" tabindex="-1"><a href="index.html#site-navigation">Home</a><a href="index.html#explore">Explore</a><a href="about.html">About</a></nav></header><main id="main"><section aria-labelledby="reminder-cards-title" class="library-page wrap" id="reminder-cards" style="--library:var(--orange)"><div class="library-banner"><p class="eyebrow">A little perspective.</p><h1 id="reminder-cards-title">The Reminder Cards</h1><p>Small reminders for the complicated business of living with ourselves and each other.</p></div><div class="library-list"><h2>The Fool’s Little Reminders for Being Human</h2><article class="library-entry reminder-feature"><p class="eyebrow">Card 01 / Preview</p><h3>Let Go of Common Sense!</h3>
-<figure>
-  <a aria-label="Open Card 01 at full size"
-     class="card-image-link"
-     href="downloads/reminder-cards/01-let-go-of-common-sense.png"
-     rel="noopener"
-     target="_blank">
-    <img
-      alt="The Fool’s Little Reminders for Being Human, Card 01: Let Go of Common Sense. Four colorful characters read different editions of Common Sense."
-      height="1086"
-      src="/downloads/reminder-cards/01-let-go-of-common-sense.PNG"
-      width="1448"
-    />
-  </a>
-  <figcaption>Tap the card to view it at full size.</figcaption>
-</figure>
-<details><summary>Read the reminder</summary><p><strong>What’s common to you isn’t necessarily common to everyone else.</strong></p><p>What seems obvious to one person may be completely unfamiliar to another. Our knowledge, experiences, cultures, abilities, and expectations aren’t universal, so before assuming someone should know better, consider what they actually know.</p><p>We’re not all working with the same experiences, information, or expectations. What seems obvious to you may be completely unfamiliar to someone else. Our “common sense” is shaped by where we’ve been, what we’ve learned, and what we’ve had access to.</p><p><strong>Something to consider:</strong> Have I explained what I expect, or have I simply expected them to know?</p><p><strong>A little reminder:</strong> This isn’t about lowering your standards or ignoring real issues. It’s about pausing before assuming someone “should just know” what feels obvious to you.</p></details></article><div class="library-empty"><p>More reminder cards will be added as they become available.</p></div><!-- Replace the empty-state above with library-entry blocks when documents are ready. --></div></section></main><div class="site-endnote wrap"><p>Educational content, not a substitute for professional medical or mental health care.</p><p class="version">© 2026 NIKOLAS IV · V0.3.5 · Development preview</p></div><footer class="foot wrap"><a class="footer-return" href="#site-navigation">Return to top ↑</a></footer><div class="stripe"></div></body></html>
+
+/* V0.3.8: grouped reminder collection */
+.reminder-collection{margin-top:32px}
+.reminder-collection>h2{font:900 clamp(25px,6vw,37px)/1.12 Georgia,serif;letter-spacing:-.035em;margin:0 0 18px}
+.reminder-introduction{margin:0 auto 30px;max-width:820px}
+.reminder-group{margin-top:30px;border-top:2px solid var(--black);padding-top:17px}
+.reminder-group-heading{display:flex;align-items:flex-start;gap:12px;margin:0 0 14px}
+.reminder-range{display:inline-block;flex-shrink:0;padding:5px 8px;background:var(--orange);border:1.5px solid var(--black);border-radius:5px;font-size:12px;font-weight:900;white-space:nowrap}
+.reminder-group-heading h3{font:900 clamp(20px,4.9vw,27px)/1.18 Georgia,serif;letter-spacing:-.025em;margin:0;min-width:0;overflow-wrap:break-word}
+.reminder-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
+.reminder-grid .reminder-feature{margin:0;min-width:0;padding:12px}
+.reminder-feature .card-image-link{border-radius:5px;overflow:hidden}
+.reminder-feature img{width:100%;height:auto;display:block;object-fit:contain}
+.reminder-feature figcaption{font-size:12px;line-height:1.4;color:#555;margin-top:8px}
+.reminder-group .library-empty{font-size:13px;color:#555;padding:15px;border-color:#8c887f}
+@media(min-width:650px){.reminder-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.reminder-grid .reminder-feature{padding:14px}.reminder-group{margin-top:36px}}
+</style></head><body><a class="skip" href="#main">Skip to content</a><div class="stripe"></div><header><div class="masthead"><img alt="Harm Reduction with a Sense of Humour" class="logo" src="assets/branding/logo.png"/></div><nav aria-label="Main navigation" class="nav" id="site-navigation" tabindex="-1"><a href="index.html#site-navigation">Home</a><a href="index.html#explore">Explore</a><a href="about.html">About</a></nav></header><main id="main"><section aria-labelledby="reminder-cards-title" class="library-page wrap" id="reminder-cards" style="--library:var(--orange)"><div class="library-banner"><p class="eyebrow">A little perspective.</p><h1 id="reminder-cards-title">The Reminder Cards</h1><p>Small reminders for the complicated business of living with ourselves and each other.</p></div><div class="library-list reminder-collection">
+<h2>The Fool’s Little Reminders for Being Human</h2>
+<article class="library-entry reminder-feature reminder-introduction" id="card-00">
+  <p class="eyebrow">Card 00 / Introduction</p>
+  <figure><a class="card-image-link" href="downloads/reminder-cards/00-reminder-card.PNG" aria-label="Open Card 00 at full size" target="_blank" rel="noopener"><img src="downloads/reminder-cards/00-reminder-card.PNG" alt="The Fool’s Little Reminders for Being Human, Card 00: introduction." fetchpriority="high" decoding="async"/></a><figcaption>Tap the card to view it at full size.</figcaption></figure>
+  
+</article>
+<section class="reminder-group" aria-labelledby="reminders-01-04">
+<div class="reminder-group-heading"><span class="reminder-range">#01–04</span><h3 id="reminders-01-04">Assumptions and expectations</h3></div>
+<div class="reminder-grid">
+<article class="library-entry reminder-feature" id="card-01">
+  <p class="eyebrow">Card 01</p>
+  <figure><a class="card-image-link" href="downloads/reminder-cards/01-reminder-card.webp" aria-label="Open Card 01 at full size" target="_blank" rel="noopener"><img src="downloads/reminder-cards/01-reminder-card.webp" alt="The Fool’s Little Reminders for Being Human, Card 01: Let Go of Common Sense." loading="lazy" decoding="async"/></a><figcaption>Tap the card to view it at full size.</figcaption></figure>
+  <details><summary>Read the reminder</summary><p><strong>What’s common to you isn’t necessarily common to everyone else.</strong></p><p>What seems obvious to one person may be completely unfamiliar to another. Our knowledge, experiences, cultures, abilities, and expectations aren’t universal, so before assuming someone should know better, consider what they actually know.</p><p>We’re not all working with the same experiences, information, or expectations. What seems obvious to you may be completely unfamiliar to someone else. Our “common sense” is shaped by where we’ve been, what we’ve learned, and what we’ve had access to.</p><p><strong>Something to consider:</strong> Have I explained what I expect, or have I simply expected them to know?</p><p><strong>A little reminder:</strong> This isn’t about lowering your standards or ignoring real issues. It’s about pausing before assuming someone “should just know” what feels obvious to you.</p></details>
+</article>
+<article class="library-entry reminder-feature" id="card-02">
+  <p class="eyebrow">Card 02</p>
+  <figure><a class="card-image-link" href="downloads/reminder-cards/02-reminder-card.PNG" aria-label="Open Card 02 at full size" target="_blank" rel="noopener"><img src="downloads/reminder-cards/02-reminder-card.PNG" alt="The Fool’s Little Reminders for Being Human, Card 02." loading="lazy" decoding="async"/></a><figcaption>Tap the card to view it at full size.</figcaption></figure>
+  
+</article>
+<article class="library-entry reminder-feature" id="card-03">
+  <p class="eyebrow">Card 03</p>
+  <figure><a class="card-image-link" href="downloads/reminder-cards/03-reminder-card.PNG" aria-label="Open Card 03 at full size" target="_blank" rel="noopener"><img src="downloads/reminder-cards/03-reminder-card.PNG" alt="The Fool’s Little Reminders for Being Human, Card 03." loading="lazy" decoding="async"/></a><figcaption>Tap the card to view it at full size.</figcaption></figure>
+  
+</article>
+<article class="library-entry reminder-feature" id="card-04">
+  <p class="eyebrow">Card 04</p>
+  <figure><a class="card-image-link" href="downloads/reminder-cards/04-reminder-cards.PNG" aria-label="Open Card 04 at full size" target="_blank" rel="noopener"><img src="downloads/reminder-cards/04-reminder-cards.PNG" alt="The Fool’s Little Reminders for Being Human, Card 04." loading="lazy" decoding="async"/></a><figcaption>Tap the card to view it at full size.</figcaption></figure>
+  
+</article>
+</div>
+</section>
+<section class="reminder-group" aria-labelledby="reminders-05-08">
+<div class="reminder-group-heading"><span class="reminder-range">#05–08</span><h3 id="reminders-05-08">Perspective and identity</h3></div>
+<div class="library-empty"><p>More reminder cards coming soon.</p></div>
+</section>
+<section class="reminder-group" aria-labelledby="reminders-09-12">
+<div class="reminder-group-heading"><span class="reminder-range">#09–12</span><h3 id="reminders-09-12">Responsibility, uncertainty, and interpretation</h3></div>
+<div class="library-empty"><p>More reminder cards coming soon.</p></div>
+</section>
+<section class="reminder-group" aria-labelledby="reminders-13-16">
+<div class="reminder-group-heading"><span class="reminder-range">#13–16</span><h3 id="reminders-13-16">Compassion and the ordinary experience of being alive</h3></div>
+<div class="library-empty"><p>More reminder cards coming soon.</p></div>
+</section>
+<section class="reminder-group" aria-labelledby="reminders-17-18">
+<div class="reminder-group-heading"><span class="reminder-range">#17–18</span><h3 id="reminders-17-18">The body and the permission to rest</h3></div>
+<div class="library-empty"><p>More reminder cards coming soon.</p></div>
+</section>
+</div></section></main><div class="site-endnote wrap"><p>Educational content, not a substitute for professional medical or mental health care.</p><p class="version">© 2026 NIKOLAS IV · V0.3.8 · Development preview</p></div><footer class="foot wrap"><a class="footer-return" href="#site-navigation">Return to top ↑</a></footer><div class="stripe"></div></body></html>
